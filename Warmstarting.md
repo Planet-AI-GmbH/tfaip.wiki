@@ -1,0 +1,1 @@
+Warmstarting a model before training with predifined weights is supported. See [`WarmstartParams`](https://github.com/Planet-AI-GmbH/tf2_aip_base/src/branch/devel/tfaip/base/trainer/warmstart/warmstart_params.py) for all options.

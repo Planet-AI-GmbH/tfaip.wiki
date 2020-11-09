@@ -1,0 +1,4 @@
+# Resources in Exported Model
+Resources that are also required in the exported model must be copied to exported dir and the paths correctly set (e.g. charmap or preproc). This page describes a convinient way to do this:
+## Resources in DataBase
+Each resource that shall be exported must be registered in the `DataBase.resources`-Manager. Each resource must have a corresponding entry in the parameters. Then use `self.register_resource_from_parameter(PARAM_ID)`, e.g. `self.register_resource_from_parameter('charmap')` to register the resource and `self.resources.get(PARAM_ID).abs_path` to access it and its absolute path (independent if training or LAV)
