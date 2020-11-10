@@ -6,6 +6,3 @@
 ### Run test
 * in Pycharm at Project:  Right-click on `test` select `Run 'Unittests in test'`
 * or: "Shift-Shift" , write "run" and choose `Run 'Unittests in test'`
-
-### Drone
-The test will automatically run on drone!
