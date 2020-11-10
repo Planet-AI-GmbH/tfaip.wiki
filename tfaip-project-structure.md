@@ -8,6 +8,5 @@ tfaip follows the structure of a basic python package
     * **scenario**: Location of the base scenarios (tutorial)
     * **scripts**: python scripts for command line usage of tfaip
     * **util**: general utility methods
-* **.drone.yml**: Drone config for automated tests
 * **requirements.txt**: Pip requirements of the projects
 * ...
